@@ -1,12 +1,38 @@
-# Statistics (UGR)
+# Statistics – UGR
 
-This is a repository for the Statistics subject that I took in my first year of the Bachelor's Degree in Computer Engineering at University of Granada (UGR). Here you can find the notes, exercises, exams and slides that I did for this subject.
+This repository contains coursework, exercises, and assessments related to the **Statistics** course, part of the **Bachelor’s Degree in Computer Science** at the **University of Granada (UGR)**.
 
-## Contents
+---
 
-- Exercises: This folder contains the exercises that I did for the Statistics subject. The exercises are divided into different topics and levels of difficulty.
-- Exams: This folder contains the exams that I did for the Statistics subject. The exams are from different years and terms and include the solutions.
+##  Course Overview
+This course introduces foundational concepts in statistics essential for data analysis and computational applications.
 
-## Contact
+### Core topics:
+- Descriptive statistics (mean, median, mode, variance, standard deviation)
+- Probability theory and distributions
+- Sampling methods and confidence intervals
+- Hypothesis testing (t-tests, chi-square tests, etc.)
+- Introduction to regression and correlation analysis
 
-If you have any questions or suggestions about my repository, you can contact me at joseapadialmolina@gmail.com. Thank you for visiting my GitHub profile. 😊
+---
+
+##  Repository Structure
+- `Exercises/` → Problem sets and solutions  
+- `Exams/` → Past exam papers and solutions  
+
+---
+
+##  Tools & Languages
+- **R** → For statistical modeling and analysis  
+
+---
+
+##  Academic Context
+- **Degree:** Bachelor’s in Computer Science (UGR)  
+- **Year:** 1st year  
+- **Semester:** 2nd  
+- **Department:** Mathematics / Statistics  
+
+---
+
+[![Back to Index](https://img.shields.io/badge/←%20Back_to_Index-2ea44f?style=for-the-badge)](https://github.com/josepadial-edu/bachelor-computer-science-index)
