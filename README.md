@@ -36,3 +36,9 @@ This course introduces foundational concepts in statistics essential for data an
 ---
 
 [![Back to Index](https://img.shields.io/badge/←%20Back_to_Index-2ea44f?style=for-the-badge)](https://github.com/josepadial-edu/bachelor-computer-science-index)
+
+---
+
+## 📬 Contact
+For questions or suggestions about these repositories:  
+🔗 [GitHub Profile – josepadial](https://github.com/josepadial)
